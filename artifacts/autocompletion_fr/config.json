@@ -1,0 +1,14 @@
+{
+  "task": "autocompletion_fr",
+  "language": "Français",
+  "best_architecture": "Bidirectional_GRU",
+  "vocab_size": 1500,
+  "max_seq_len": 12,
+  "embedding_dim": 64,
+  "rnn_units": 64,
+  "best_loss": 0.5475198030471802,
+  "perplexity": 1.72895953555579,
+  "top1_accuracy": 0.8610386252403259,
+  "top5_accuracy": 0.9636394381523132,
+  "model_size_mb": 3.92
+}

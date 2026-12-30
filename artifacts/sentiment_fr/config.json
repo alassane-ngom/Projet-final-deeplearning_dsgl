@@ -1,0 +1,16 @@
+{
+  "task": "sentiment_fr",
+  "best_architecture": "Bidirectional_LSTM",
+  "vocab_size": 10000,
+  "max_len": 29,
+  "num_classes": 2,
+  "class_names": [
+    "Négatif",
+    "Positif"
+  ],
+  "embedding_dim": 64,
+  "rnn_units": 64,
+  "best_accuracy": 0.7477763659466328,
+  "best_f1_macro": 0.7470502208963816,
+  "model_size_mb": 8.12
+}

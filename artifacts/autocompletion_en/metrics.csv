@@ -1,0 +1,2 @@
+architecture,best_loss,final_loss,perplexity,top1_accuracy,top5_accuracy,epochs_run,train_time_sec,params
+Bidirectional_LSTM,1.6658945083618164,1.668613076210022,5.290403443964234,0.593797504901886,0.8280512094497681,133,522.62,355548

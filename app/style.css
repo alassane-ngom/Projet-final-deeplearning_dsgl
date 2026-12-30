@@ -1,0 +1,167 @@
+:root {
+  --apple-bg: #f5f5f7;
+  --apple-card: #ffffff;
+  --apple-label: #1d1d1f;
+  --apple-label-2: rgba(60, 60, 67, 0.73);
+  --apple-border: rgba(0, 0, 0, 0.06);
+  --apple-accent: #0071ec;
+  --apple-green: #248a3d;
+  --apple-green-bg: rgba(52, 199, 89, 0.14);
+  --apple-red: #c92a22;
+  --apple-red-bg: rgba(255, 59, 48, 0.12);
+  --apple-track: rgba(120, 120, 128, 0.14);
+  --apple-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --apple-bg: #000000;
+    --apple-card: #1c1c1e;
+    --apple-label: #f5f5f7;
+    --apple-label-2: rgba(235, 235, 245, 0.65);
+    --apple-border: rgba(255, 255, 255, 0.09);
+    --apple-accent: #0a84ff;
+    --apple-green: #30d158;
+    --apple-green-bg: rgba(48, 209, 88, 0.16);
+    --apple-red: #ff453a;
+    --apple-red-bg: rgba(255, 69, 58, 0.16);
+    --apple-track: rgba(120, 120, 128, 0.28);
+    --apple-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  }
+}
+
+html, body, [class*="css"] {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+}
+
+.stApp {
+  background-color: var(--apple-bg);
+  color: var(--apple-label);
+}
+
+#MainMenu, footer {
+  visibility: hidden;
+}
+
+.block-container {
+  padding-top: 2.2rem;
+  padding-bottom: 3rem;
+  max-width: 980px;
+}
+
+.apple-hero {
+  margin-bottom: 1.4rem;
+}
+
+.apple-hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--apple-label);
+  margin: 0 0 0.35rem 0;
+}
+
+.apple-hero-subtitle {
+  font-size: 1rem;
+  color: var(--apple-label-2);
+  margin: 0;
+}
+
+.apple-card {
+  background-color: var(--apple-card);
+  border: 1px solid var(--apple-border);
+  border-radius: 14px;
+  padding: 1.25rem 1.4rem;
+  box-shadow: var(--apple-shadow);
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.apple-card-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--apple-label-2);
+  margin-bottom: 0.65rem;
+}
+
+.apple-badge {
+  display: inline-block;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.apple-badge-pos {
+  color: var(--apple-green);
+  background-color: var(--apple-green-bg);
+}
+
+.apple-badge-neg {
+  color: var(--apple-red);
+  background-color: var(--apple-red-bg);
+}
+
+.apple-generated-text {
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--apple-label);
+  font-weight: 500;
+}
+
+.apple-prob-row {
+  margin-bottom: 0.7rem;
+}
+
+.apple-prob-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  margin-bottom: 0.25rem;
+  color: var(--apple-label);
+}
+
+.apple-prob-pct {
+  font-weight: 600;
+  color: var(--apple-label-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.apple-prob-track {
+  width: 100%;
+  height: 7px;
+  background-color: var(--apple-track);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.apple-prob-fill {
+  height: 100%;
+  background-color: var(--apple-accent);
+  border-radius: 999px;
+}
+
+.apple-info-note {
+  background-color: var(--apple-card);
+  border: 1px solid var(--apple-border);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  color: var(--apple-label-2);
+  font-size: 0.95rem;
+}
+
+div.stButton > button {
+  border-radius: 999px;
+  font-weight: 500;
+  border: 1px solid var(--apple-border);
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+div.stButton > button[kind="primary"] {
+  background-color: var(--apple-accent);
+  border: none;
+  color: #ffffff;
+}

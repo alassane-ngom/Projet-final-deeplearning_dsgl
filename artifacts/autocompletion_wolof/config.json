@@ -1,0 +1,14 @@
+{
+  "task": "autocompletion_wolof",
+  "language": "Wolof",
+  "best_architecture": "Bidirectional_SimpleRNN",
+  "vocab_size": 1500,
+  "max_seq_len": 12,
+  "embedding_dim": 64,
+  "rnn_units": 64,
+  "best_loss": 0.5719945430755615,
+  "perplexity": 1.7717974558383571,
+  "top1_accuracy": 0.8686244487762451,
+  "top5_accuracy": 0.9651382565498352,
+  "model_size_mb": 3.54
+}
