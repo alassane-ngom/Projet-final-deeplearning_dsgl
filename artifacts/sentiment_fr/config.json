@@ -10,7 +10,7 @@
   ],
   "embedding_dim": 64,
   "rnn_units": 64,
-  "best_accuracy": 0.7477763659466328,
-  "best_f1_macro": 0.7470502208963816,
+  "best_accuracy": 0.745446844557391,
+  "best_f1_macro": 0.7453326300324437,
   "model_size_mb": 8.12
 }

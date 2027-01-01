@@ -137,11 +137,11 @@ def render_sentiment_tab(sent_art: Optional[Dict[str, Any]]) -> None:
 
     st.caption("Exemples rapides")
     col1, col2, col3 = st.columns(3)
-    if col1.button("Exemple positif", use_container_width=True):
+    if col1.button("Exemple positif", width="stretch"):
         st.session_state["sentiment_input"] = "J'ai adoré ce voyage, l'accueil était chaleureux et magnifique !"
-    if col2.button("Négatif avec négation", use_container_width=True):
+    if col2.button("Négatif avec négation", width="stretch"):
         st.session_state["sentiment_input"] = "Je ne recommande pas du tout ce service, rien n'a fonctionné."
-    if col3.button("Négation positive", use_container_width=True):
+    if col3.button("Négation positive", width="stretch"):
         st.session_state["sentiment_input"] = "Ce film n'est pas mauvais du tout, j'ai bien aimé la fin."
 
     user_text = st.text_area(
@@ -231,16 +231,19 @@ def render_autocompletion_tab(
     tokenizer = art["tokenizer"]
     max_seq_len = int(cfg["max_seq_len"])
 
+    seed_key = f"auto_seed_{lang_choice}"
+    if seed_key not in st.session_state:
+        st.session_state[seed_key] = examples[0]
+
     st.caption(f"Amorces suggérées ({lang_choice})")
     b_cols = st.columns(len(examples))
     for idx, ex in enumerate(examples):
-        if b_cols[idx].button(ex, key=f"ex_{lang_choice}_{idx}", use_container_width=True):
-            st.session_state["auto_seed"] = ex
+        if b_cols[idx].button(ex, key=f"ex_{lang_choice}_{idx}", width="stretch"):
+            st.session_state[seed_key] = ex
 
     seed_text = st.text_input(
         "Début de phrase",
-        key="auto_seed",
-        value=st.session_state.get("auto_seed", examples[0]),
+        key=seed_key,
         placeholder=f"Ex. : {examples[0]}",
     )
 
@@ -302,7 +305,7 @@ def render_autocompletion_tab(
                 }
                 for s in steps
             ]
-            st.dataframe(pd.DataFrame(hist_rows), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(hist_rows), width="stretch", hide_index=True)
 
 
 def main() -> None:

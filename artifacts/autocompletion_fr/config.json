@@ -6,9 +6,9 @@
   "max_seq_len": 12,
   "embedding_dim": 64,
   "rnn_units": 64,
-  "best_loss": 0.5475198030471802,
-  "perplexity": 1.72895953555579,
-  "top1_accuracy": 0.8610386252403259,
-  "top5_accuracy": 0.9636394381523132,
+  "best_loss": 0.6922682523727417,
+  "perplexity": 1.9982429159140724,
+  "top1_accuracy": 0.8286339640617371,
+  "top5_accuracy": 0.9547176361083984,
   "model_size_mb": 3.92
 }
